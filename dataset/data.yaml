@@ -1,0 +1,20 @@
+names:
+- '0'
+- car
+- helmet
+- license plate
+- motorcycle
+- no helmet
+- no seat belt
+- person
+- seatbelt
+nc: 9
+roboflow:
+  license: CC BY 4.0
+  project: seatbelt-helmet-detection-bauvj
+  url: https://universe.roboflow.com/helmetseatbelt-detection/seatbelt-helmet-detection-bauvj/dataset/1
+  version: 1
+  workspace: helmetseatbelt-detection
+test: dataset/test/images
+train: dataset/train/images
+val: dataset/valid/images
